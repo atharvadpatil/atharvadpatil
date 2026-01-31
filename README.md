@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi there, I'm Atharva Patil 👋
 
-<!--
-**atharvadpatil/atharvadpatil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MS CS @ UMass Amherst | SWE • Full-Stack • Applied ML  
+I’m a passionate software engineer who loves building impactful products and constantly learning new technologies to sharpen my craft.
 
-Here are some ideas to get you started:
+📍 Amherst, MA  
+🔎 Currently looking for **SWE / ML Internship (Summer 2026)**  
+🔗 Personal Website: https://atharvadpatil.vercel.app/   
+💼 LinkedIn: https://www.linkedin.com/in/atharvadpatil  
+📫 Email: adpatil@umass.edu
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+- Master’s student in Computer Science at **UMass Amherst**
+- Former **Software Development Engineer @ Ernst & Young**
+- Experienced in building **cloud-based products**, **backend APIs**, and **real-time systems**
+- Strong interest in **systems + product engineering**, with a focus on **performance, scalability, and clean architecture**
+
+---
+
+## ⚙️ Tech Stack
+
+**Languages:** Python, TypeScript, JavaScript, Java, SQL, C++  
+**Frontend:** React, Angular, Next.js, Tailwind CSS  
+**Backend:** Node.js, Express.js, Django, REST APIs, gRPC, WebSockets, Celery, Microservices  
+**Data:** PostgreSQL, MongoDB, Redis, Kafka, Spark, ETL, Neo4j  
+**Cloud/DevOps:** Docker, AWS, Azure, CI/CD  
+
+---
+
+## 🏆 Highlights
+- EY Kudos Award + EY Budding Star Award
+- Smart India Hackathon National Finalist (20,000+ entries)
+- Rakathon Top 100 (1,000+ teams)
+- EY Techathon 2.0 — 2nd Place (1,000+ participants)
+
+---
+
+## 📌 What I'm Exploring Right Now
+- Agentic AI workflows (tool-calling, orchestration, memory, evaluators)
+- Generative models: Diffusion models, Normalizing Flows
+- Real-time data pipelines (Kafka, Spark Streaming, ETL)
